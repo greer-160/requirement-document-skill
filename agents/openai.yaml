@@ -1,0 +1,6 @@
+interface:
+  display_name: "Requirement Contract Planner"
+  short_description: "把大白话需求转成前后端开发契约"
+  default_prompt: "Use $requirement-contract-planner to turn product requirements and existing frontend/backend code into capability-centered development docs."
+policy:
+  allow_implicit_invocation: true
